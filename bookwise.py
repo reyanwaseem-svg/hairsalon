@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.set_page_config(page_title="ARJ Vertex - Physiotherapy", page_icon="💪", layout="centered")
+st.set_page_config(page_title="ARJ Vertex - Hair Salon", page_icon="💈", layout="centered")
 
 # Golden + Green Animated Background
 st.markdown("""
@@ -24,14 +24,14 @@ try:
 except:
     pass
 
-st.title("💪 ARJ Vertex Physiotherapy")
+st.title("💈 ARJ Vertex Hair Salon")
 st.write("Book your appointment in 30 seconds")
 st.divider()
 
 name = st.text_input("Your Name")
 phone = st.text_input("Your Phone Number")
-doctor = st.selectbox("Select Physiotherapist", ["Dr. Ayesha Khan", "Dr. Bilal Ahmed", "Dr. Sana Malik"])
-service = st.selectbox("Select Service", ["Back Pain", "Knee Pain", "Shoulder Pain", "Sports Injury", "Slip Disc", "Sciatica", "Paralysis Recovery"])
+doctor = st.selectbox("Select Barber", ["Saleem Barber"])
+service = st.selectbox("Select Service", ["Hair Cut", "Beard Trim", "Hair Color", "Head Massage", "Facial", "Shave"])
 date = st.date_input("Select Date")
 time = st.selectbox("Select Time", ["10:00 AM", "11:00 AM", "12:00 PM", "2:00 PM", "4:00 PM", "6:00 PM", "8:00 PM"])
 
@@ -39,7 +39,7 @@ st.divider()
 
 if st.button("✅ Confirm Booking on WhatsApp", use_container_width=True):
     if name and phone:
-        message = f"Assalamualaikum, I want to book an appointment.%0AName: {name}%0APhone: {phone}%0APhysiotherapist: {doctor}%0AService: {service}%0ADate: {date}%0ATime: {time}"
+        message = f"Assalamualaikum, I want to book an appointment.%0AName: {name}%0APhone: {phone}%0ABarber: {doctor}%0AService: {service}%0ADate: {date}%0ATime: {time}"
         whatsapp_link = f"https://wa.me/923000000000?text={message}"
         st.success(f"Thank you {name}! Your booking is ready.")
         st.markdown(f"[👉 Click here to send on WhatsApp]({whatsapp_link})")
